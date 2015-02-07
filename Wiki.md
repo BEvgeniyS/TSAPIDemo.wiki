@@ -5,11 +5,11 @@ Tested so far:
 * acsAbortStream - no known issues
 * acsGetEventBlock - no known issues
 * acsGetEventPoll - no known issues
-* acsSetESR - outputs to Debug. !need to make sure no TSAPI call happen during callback!<br />  
+* acsSetESR - outputs to Debug. !need to make sure no TSAPI call happen during callback!
 * cstaSnapshotDeviceReq - no known issues
 * cstaSnapshotCallReq - no known issues
 * cstaGetDeviceList - returns empty list (need more testing/AES configuring)
-* cstaClearCall - one-x agent experienced graphical glitches after call cleared (sometimes)<br />  
+* cstaClearCall - one-x agent experienced graphical glitches after call cleared (sometimes)
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 * acsEventNotify - outputs to Debug. no known issues
