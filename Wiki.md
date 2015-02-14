@@ -6,7 +6,7 @@ Tested so far:
 * acsAbortStream - no known issues
 * acsGetEventBlock - no known issues
 * acsGetEventPoll - no known issues
-* acsSetESR - outputs to Debug. !need to make sure no TSAPI call happen during callback!
+* acsSetESR - outputs to Debug. !need to make sure no TSAPI call happen during callback!. Callback on a garbage collected delegate may happen.
 * acsEventNotify - outputs to Debug. no known issues
 * acsEnumServerNames - need to try output when there are more than one serverIDs
 * acsQueryAuthInfo - no known issues
