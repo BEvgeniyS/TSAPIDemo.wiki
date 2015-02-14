@@ -16,8 +16,9 @@ Tested so far:
 * cstaSnapshotCallReq - no known issues
 * cstaGetDeviceList - returns empty list (need more testing/AES configuring)
 * cstaGetAPICaps - no known issues
-* cstaClearCall - one-x agent experienced graphical glitches after call cleared (sometimes)
+* cstaClearCall - possible one-x agent inconsistencies  
 * cstaQueryCallMonitor - no known issues
+* cstaAlternateCall - possible one-x agent inconsistencies  
 
 ### Att
 * attMakeVersionString - no known issues
