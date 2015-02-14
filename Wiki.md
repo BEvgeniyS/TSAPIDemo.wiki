@@ -16,7 +16,8 @@ Tested so far:
 * cstaSnapshotCallReq - no known issues
 * cstaGetDeviceList - returns empty list (need more testing/AES configuring)
 * cstaGetAPICaps - no known issues
-* cstaClearCall - possible one-x agent inconsistencies  
+* cstaClearCall - possible one-x agent inconsistencies
+* cstaClearConnection - no known issues
 * cstaQueryCallMonitor - no known issues
 * cstaAlternateCall - possible one-x agent inconsistencies  
 
