@@ -20,7 +20,9 @@ Tested so far:
 * cstaClearConnection - no known issues
 * cstaQueryCallMonitor - no known issues
 * cstaAlternateCall - possible one-x agent inconsistencies  
+* cstaConferenceCall - conference created when call1 is on hold and call2 is active
 
 ### Att
+* attClearConnection - no issues but I need to understand the role of u2u info here
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
