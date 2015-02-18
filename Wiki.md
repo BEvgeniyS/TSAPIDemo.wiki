@@ -25,5 +25,6 @@ Tested so far:
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
+* attConsultationCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
