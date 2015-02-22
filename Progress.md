@@ -32,5 +32,6 @@ Tested so far:
 * attV6DirectAgentCall, attDirectAgentCall - no known issues
 * attV6SupervisorAssistCall, attSupervisorAssistCall - no known issues
 * attV6MakeCall(), attMakeCall() - no known issues
+* attV6DirectAgentCall(), attDirectAgentCall() - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
