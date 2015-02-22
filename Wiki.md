@@ -23,6 +23,7 @@ Tested so far:
 * cstaConferenceCall - conference created when call1 is on hold and call2 is active
 * cstaConsultantCall - no known issues
 * cstaDeflectCall - no known issues
+* cstaHoldCall - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
