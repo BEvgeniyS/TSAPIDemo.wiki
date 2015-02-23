@@ -25,13 +25,16 @@ Tested so far:
 * cstaDeflectCall - no known issues
 * cstaHoldCall - no known issues
 * cstaMakeCall - no known issues
+* cstaMakePredictiveCall - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
 * attV6ConsultationCall, attConsultationCall - no known issues
 * attV6DirectAgentCall, attDirectAgentCall - no known issues
 * attV6SupervisorAssistCall, attSupervisorAssistCall - no known issues
-* attV6MakeCall(), attMakeCall() - no known issues
-* attV6DirectAgentCall(), attDirectAgentCall() - no known issues
+* attV6MakeCall, attMakeCall - no known issues
+* attV6DirectAgentCall, attDirectAgentCall - no known issues
+* attV6MakePredictiveCall, attMakePredictiveCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
+
