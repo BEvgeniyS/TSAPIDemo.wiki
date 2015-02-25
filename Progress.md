@@ -26,6 +26,7 @@ Tested so far:
 * cstaHoldCall - no known issues
 * cstaMakeCall - no known issues
 * cstaMakePredictiveCall - no known issues
+* cstaPickupCall - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
