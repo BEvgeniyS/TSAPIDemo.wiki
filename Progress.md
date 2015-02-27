@@ -27,6 +27,7 @@ Tested so far:
 * cstaMakeCall - no known issues
 * cstaMakePredictiveCall - no known issues
 * cstaPickupCall - no known issues
+* cstaReconnectCall - no known issues. First call appearence should be on hold, second call appearence should be active
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
@@ -36,6 +37,7 @@ Tested so far:
 * attV6MakeCall, attMakeCall - no known issues
 * attV6DirectAgentCall, attDirectAgentCall - no known issues
 * attV6MakePredictiveCall, attMakePredictiveCall - no known issues
+* attV6ReconnectCall, attReconnectCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
