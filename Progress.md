@@ -38,6 +38,7 @@ Tested so far:
 * attV6DirectAgentCall, attDirectAgentCall - no known issues
 * attV6MakePredictiveCall, attMakePredictiveCall - no known issues
 * attV6ReconnectCall, attReconnectCall - no known issues
+* attSendDTMFToneExt, attSendDTMFTone - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
