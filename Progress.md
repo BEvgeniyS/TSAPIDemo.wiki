@@ -39,6 +39,7 @@ Tested so far:
 * attV6MakePredictiveCall, attMakePredictiveCall - no known issues
 * attV6ReconnectCall, attReconnectCall - no known issues
 * attSendDTMFToneExt, attSendDTMFTone - no known issues
+* attSelectiveListeningHold - works with first call appearence. Needs more testing on real devices
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
