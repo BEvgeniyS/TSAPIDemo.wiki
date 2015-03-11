@@ -41,6 +41,7 @@ Tested so far:
 * attSendDTMFToneExt, attSendDTMFTone - no known issues
 * attSelectiveListeningHold - works with first call appearence. Needs more testing on real devices
 * attSelectiveListeningRetrieve - works with first call appearence. Needs more testing on real devices
+* attSingleStepConferenceCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
