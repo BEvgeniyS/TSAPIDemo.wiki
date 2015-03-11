@@ -39,9 +39,10 @@ Tested so far:
 * attV6MakePredictiveCall, attMakePredictiveCall - no known issues
 * attV6ReconnectCall, attReconnectCall - no known issues
 * attSendDTMFToneExt, attSendDTMFTone - no known issues
-* attSelectiveListeningHold - works with first call appearence.
-* attSelectiveListeningRetrieve - works with first call appearence.
+* attSelectiveListeningHold - works with first call appearence
+* attSelectiveListeningRetrieve - works with first call appearence
 * attSingleStepConferenceCall - no known issues
+* attSingleStepTransferCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
