@@ -6,7 +6,7 @@ Tested so far:
 * acsAbortStream - no known issues
 * acsGetEventBlock - no known issues
 * acsGetEventPoll - no known issues
-* acsSetESR - !need to make sure no TSAPI call happen during callback!.
+* acsSetESR - no known issues. !need to make sure no TSAPI call happen during callback!
 * acsEventNotify - no known issues
 * acsEnumServerNames - need to try output when there are more than one serverIDs
 * acsQueryAuthInfo - no known issues
@@ -39,8 +39,8 @@ Tested so far:
 * attV6MakePredictiveCall, attMakePredictiveCall - no known issues
 * attV6ReconnectCall, attReconnectCall - no known issues
 * attSendDTMFToneExt, attSendDTMFTone - no known issues
-* attSelectiveListeningHold - works with first call appearence. Needs more testing on real devices
-* attSelectiveListeningRetrieve - works with first call appearence. Needs more testing on real devices
+* attSelectiveListeningHold - works with first call appearence.
+* attSelectiveListeningRetrieve - works with first call appearence.
 * attSingleStepConferenceCall - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
