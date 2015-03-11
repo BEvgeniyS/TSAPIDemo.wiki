@@ -6,8 +6,8 @@ Tested so far:
 * acsAbortStream - no known issues
 * acsGetEventBlock - no known issues
 * acsGetEventPoll - no known issues
-* acsSetESR - outputs to Debug. !need to make sure no TSAPI call happen during callback!.
-* acsEventNotify - outputs to Debug. no known issues
+* acsSetESR - !need to make sure no TSAPI call happen during callback!.
+* acsEventNotify - no known issues
 * acsEnumServerNames - need to try output when there are more than one serverIDs
 * acsQueryAuthInfo - no known issues
 
@@ -16,10 +16,10 @@ Tested so far:
 * cstaSnapshotCallReq - no known issues
 * cstaGetDeviceList - returns empty list (need more testing/AES configuring)
 * cstaGetAPICaps - no known issues
-* cstaClearCall - possible one-x agent inconsistencies
+* cstaClearCall - no known issues
 * cstaClearConnection - no known issues
 * cstaQueryCallMonitor - no known issues
-* cstaAlternateCall - possible one-x agent inconsistencies  
+* cstaAlternateCall - no known issues
 * cstaConferenceCall - conference created when call1 is on hold and call2 is active
 * cstaConsultantCall - no known issues
 * cstaDeflectCall - no known issues
