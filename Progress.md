@@ -28,6 +28,7 @@ Tested so far:
 * cstaMakePredictiveCall - no known issues
 * cstaPickupCall - no known issues
 * cstaReconnectCall - no known issues. First call appearence should be on hold, second call appearence should be active
+* cstaTransferCall - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
