@@ -47,6 +47,7 @@ Tested so far:
 * attSingleStepTransferCall - no known issues
 * attSetAdviceOfCharge - no known issues (not sure how to test)
 * attV6SetAgentState, attSetAgentState - no known issues
+* attSetBillRate - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
