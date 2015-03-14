@@ -29,6 +29,7 @@ Tested so far:
 * cstaPickupCall - no known issues
 * cstaReconnectCall - no known issues. First call appearence should be on hold, second call appearence should be active
 * cstaTransferCall - no known issues
+* cstaSetAgentState - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
@@ -44,6 +45,7 @@ Tested so far:
 * attSelectiveListeningRetrieve - works with first call appearence
 * attSingleStepConferenceCall - no known issues
 * attSingleStepTransferCall - no known issues
+* attV6SetAgentState, attSetAgentState - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
