@@ -48,6 +48,8 @@ Tested so far:
 * attSetAdviceOfCharge - no known issues (not sure how to test)
 * attV6SetAgentState, attSetAgentState - no known issues
 * attSetBillRate - no known issues
+* attQueryAcdSplit - no known issues
+* attQueryAgentLogin - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
