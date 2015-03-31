@@ -50,6 +50,7 @@ Tested so far:
 * attSetBillRate - no known issues
 * attQueryAcdSplit - no known issues
 * attQueryAgentLogin - no known issues
+* cstaQueryAgentState - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
