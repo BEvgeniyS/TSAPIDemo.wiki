@@ -30,6 +30,7 @@ Tested so far:
 * cstaReconnectCall - no known issues. First call appearence should be on hold, second call appearence should be active
 * cstaTransferCall - no known issues
 * cstaSetAgentState - no known issues
+* cstaQueryAgentState - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
@@ -50,7 +51,7 @@ Tested so far:
 * attSetBillRate - no known issues
 * attQueryAcdSplit - no known issues
 * attQueryAgentLogin - no known issues
-* cstaQueryAgentState - no known issues
+* attQueryCallClassifier - no known issues
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
