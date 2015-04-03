@@ -31,6 +31,7 @@ Tested so far:
 * cstaTransferCall - no known issues
 * cstaSetAgentState - no known issues
 * cstaQueryAgentState - no known issues
+* cstaQueryDeviceInfo - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
