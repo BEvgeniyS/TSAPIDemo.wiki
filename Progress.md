@@ -53,6 +53,7 @@ Tested so far:
 * attQueryAcdSplit - no known issues
 * attQueryAgentLogin - no known issues
 * attQueryCallClassifier - no known issues
+* attQueryDeviceName - returned ATT_QUERY_DEVICE_NAME_CONF differs from value in SDK
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
 
