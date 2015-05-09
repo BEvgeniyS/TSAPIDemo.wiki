@@ -59,8 +59,8 @@ Tested so far:
 * attQueryCallClassifier - no known issues
 * attQueryDeviceName - returned ATT_QUERY_DEVICE_NAME_CONF differs from value in SDK
 * attQueryEndpointRegistrationInfo - untested, need PDV11
-* attMakeVersionString - no known issues
-* attQueryUCID - no known issues
 * attQueryStationStatus - no known issues
 * attV10QueryStationStatus - untested, need PDV10
 * attQueryTrunkGroup - no known issues
+* attQueryUCID - no known issues
+* attMakeVersionString - no known issues
