@@ -35,7 +35,7 @@ Tested so far:
 * cstaQueryDoNotDisturb - no known issues
 * cstaQueryForwarding - no known issues
 * cstaQueryMsgWaitingInd - no known issues
-* attQueryStationStatus - can't test ATTV10
+* attQueryTimeOfDay - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
@@ -61,4 +61,6 @@ Tested so far:
 * attQueryEndpointRegistrationInfo - untested, need PDV11
 * attMakeVersionString - no known issues
 * attQueryUCID - no known issues
+* attQueryStationStatus - no known issues
+* attV10QueryStationStatus - untested, need PDV10
 
