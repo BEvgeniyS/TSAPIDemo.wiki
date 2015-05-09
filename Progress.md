@@ -63,4 +63,4 @@ Tested so far:
 * attQueryUCID - no known issues
 * attQueryStationStatus - no known issues
 * attV10QueryStationStatus - untested, need PDV10
-
+* attQueryTrunkGroup - no known issues
