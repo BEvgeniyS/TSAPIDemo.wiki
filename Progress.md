@@ -34,6 +34,7 @@ Tested so far:
 * cstaQueryDeviceInfo - no known issues
 * cstaQueryDoNotDisturb - no known issues
 * cstaQueryForwarding - no known issues
+* cstaQueryMsgWaitingInd - no known issues
 
 ### Att
 * attClearConnection - no issues but I need to understand the role of u2u info here
